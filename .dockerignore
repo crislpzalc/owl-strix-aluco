@@ -1,0 +1,6 @@
+*
+!algorithm/app.py
+!algorithm/inference.py
+!algorithm/requirements.txt
+!owl/
+**/__pycache__

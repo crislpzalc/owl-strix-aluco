@@ -1,0 +1,17 @@
+type,name,artefact,notes
+0,"Luminal contents and debris",,""
+1,"Luminal epithelial lining",,""
+2,"Fibromuscular stroma",,
+3,"Glandular epithelium with enlarged nuclei and irregular glands within the stroma",,"resembles an architecture pathologists already assess"
+4,"Glandular epithelium with hemorrhage",,""
+5,"Fibromuscular stroma with scattered nuclei",,""
+6,"Striated muscle (likely periprostatic)",,"outside the prostate; reflects how the specimen was cut"
+7,"Regular glandular epithelium",,"frequent among the patches that raise the risk"
+8,"Organized fibromuscular stroma",,""
+9,"Hypocellular fibrous stroma",,""
+10,"Hemorrhagic background and artefacts",yes,""
+11,"Hyperplastic glands",,"frequent among the patches that raise the risk"
+12,"Stroma with hyperchromatic nuclei and inflammatory infiltrate",,"frequent among the patches that lower the risk"
+13,"Smooth muscle tissue",,"named Nov 5"
+14,"Mixed stromal, adipose, and vascular tissue",,""
+15,"Smooth muscle tissue",,"named Nov 5"

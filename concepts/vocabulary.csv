@@ -1,0 +1,37 @@
+concept_id,name,description,visual_cues,notes
+S01,Dense fibromuscular stroma,Normal prostatic stroma of smooth muscle and fibroblasts,"Compact pink bundles, elongated nuclei",
+S02,Loose oedematous stroma,Stroma with pale space between fibres,"Pale, wispy, few cells",
+S03,Reactive stroma,Stroma with many plump fibroblasts and loss of smooth muscle,"Paler, more cellular, wavy fibroblasts around epithelium",
+S04,Collagen-rich fibrous stroma,Dense collagen with few cells,"Glassy pink, acellular",
+S05,Smooth muscle bundles,Thick organised muscle fascicles,"Bright pink cells with cigar-shaped nuclei",
+I01,Sparse lymphocytes,Scattered small lymphocytes in stroma,"Small round dark nuclei, isolated",
+I02,Dense lymphoid aggregate,Clusters of lymphocytes,"Dense blue nodular clusters",
+I03,Lymphoid follicle,Organised lymphoid aggregate with a germinal centre,"Paler centre surrounded by dark rim",
+I04,Plasma cells,Plasma cells in stroma,"Eccentric clock-face nuclei, purple cytoplasm",
+I05,Neutrophils,Acute inflammatory cells,"Multilobed nuclei, often in lumens",
+I06,Foamy macrophages,Macrophages with vacuolated cytoplasm,"Pale bubbly cytoplasm, small nuclei",
+E01,Benign glands with two cell layers,Glands with basal and luminal layers,"Papillary infoldings, visible basal layer",
+E02,Atrophic glands,Glands with scant cytoplasm,"Small or dilated glands, thin flat epithelium",
+E05,Clear cytoplasm,Epithelial cells with pale or clear cytoplasm,"White-ish cytoplasm",
+E06,Amphophilic cytoplasm,Epithelial cells with purple-pink cytoplasm,"Darker cytoplasm than benign glands",
+N01,Enlarged nuclei,Nuclei larger than in benign glands,"Big round nuclei",
+N02,Prominent nucleoli,Visible nucleoli,"Dark red-purple dot inside nucleus",
+N03,Hyperchromatic nuclei,Dark-staining nuclei,"Very dark blue nuclei",
+N04,Mitotic figures,Dividing cells,"Condensed chromosome figures",
+N05,High cell density,Many nuclei per area,"Crowded dark area at low power",
+L01,Luminal secretions,Pink material in gland lumens,"Pink amorphous content",
+L02,Corpora amylacea,Laminated concretions in benign lumens,"Round layered pink bodies",
+L03,Intraluminal crystalloids,Sharp crystal-like structures in lumens,"Eosinophilic angular shapes",
+L04,Blue mucin,Mucin in lumens,"Faint blue-grey wispy material",
+O01,Adipose tissue,Fat,"Large empty round cells",
+O02,Nerve bundle,Peripheral nerve (presence only),"Wavy fibres, pale pink bundle",
+O03,Blood vessels,Arteries veins capillaries,"Vessel walls, red blood cells in lumen",
+O04,Haemorrhage,Red blood cells outside vessels,"Bright red areas",
+O05,Seminal vesicle or ejaculatory duct epithelium,Non-prostatic epithelium,"Golden-brown pigment, irregular nuclei",
+O06,Urothelium,Urothelial lining near the urethra,"Multilayered epithelium",
+A01,Tissue fold,Artefact,"Darker double-thickness band",Artefact: must never drive a prediction
+A02,Pen or ink mark,Artefact,"Blue green or black colour",Artefact
+A03,Out of focus,Artefact,"Blurry area",Artefact
+A04,Cautery artefact,Artefact at surgical edges,"Smeared, streaming nuclei",Artefact
+A05,Tear or crack,Artefact,"White gap through tissue",Artefact
+A06,Air bubble or debris,Artefact,"Round outlines, dirt",Artefact
