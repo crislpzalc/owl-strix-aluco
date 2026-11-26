@@ -1,6 +1,6 @@
 # data
 
-Local copies only, not tracked by git. The shared copy lives in the Drive folder `OWL_Challenge` (see the main README).
+Local copies only, not tracked by git. Get them with `scripts/download_leopard.py` (public LEOPARD data).
 
 ```
 raw/images/              a few slides to look at locally

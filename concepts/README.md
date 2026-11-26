@@ -1,7 +1,7 @@
 # Concept list
 
 Plain descriptions of what can be seen in the tissue, used to describe the tissue types our model
-finds. First draft, to be reviewed by someone with pathology training.
+finds. The final names of the 16 tissue types, given by reviewers with medical training, are in `tissue_types_313d82d8.csv`.
 
 Never add terms that belong to grading or staging systems, or that describe a known biomarker:
 

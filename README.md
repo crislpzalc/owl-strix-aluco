@@ -50,7 +50,7 @@ random patches. Full log: `docs/experiments.csv`.
 | `notebooks/` | Colab notebooks that run the scripts on the full data |
 | `concepts/` | Tissue type names and the list of terms we never use |
 | `splits/` | The 5 cross-validation folds |
-| `docs/` | Experiment log and reviews of the code |
+| `docs/` | Experiment log |
 | `tests/` | Tests on synthetic slides (`python -m pytest tests`) |
 
 | Script | Step |
